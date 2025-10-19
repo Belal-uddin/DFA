@@ -1,0 +1,4 @@
+source venv/bin/activate   # (Mac/Linux)
+venv\Scripts\activate      # (Windows PowerShell)
+
+pip freeze > requirements.txt
