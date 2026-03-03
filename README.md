@@ -22,3 +22,11 @@ This project demonstrates how to integrate a machine learning model into a web a
 
 ---
 
+
+## 🖼️ Interface Preview
+
+### 🏠 Home Page
+![Home Page]()
+
+### 💬 Question & Answer Result
+![Q&A Result]()
