@@ -26,7 +26,10 @@ This project demonstrates how to integrate a machine learning model into a web a
 ## 🖼️ Interface Preview
 
 ### 🏠 Home Page
-![Home Page]()
+![Home Page](./doc/home-page.png)
 
 ### 💬 Question & Answer Result
-![Q&A Result]()
+![Q&A Result](./doc/medichatbot1.png)
+
+### 💬 Question & Answer Result
+![Q&A Result](./doc/medichatbot2.png)
